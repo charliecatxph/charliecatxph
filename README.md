@@ -48,6 +48,7 @@ I'm a craftsman first. If it ships, it's production-ready. If I don't understand
 ## 🛠️ What I build
 
 | | |
+|:--|:--|
 | 🌐 **SaaS that earns its keep** | Next.js (Pages Router, SSR) and React up front, Express 5 and Node behind it, Prisma over PostgreSQL, MariaDB or MongoDB. Stripe, OpenAI, Socket.IO, Redis and Firebase SSO when the product needs them. Yes, I'm the Pages Router guy. No, I won't be taking questions. |
 | 🤖 **Hardware that talks back** | Raspberry Pi, ESP32, STM32 (HAL) and SUNMI receipt printers. MQTT, serial and WebSocket, all behind typed adapters, because firmware deserves types too. I design the boards too, mainly in KiCad and EasyEDA, with Altium when it's called for. If it has a voltage, I want to meet it. |
 | 📱 **Mobile** | Expo to ship, Flutter because I like options. Phones are just very expensive microcontrollers with screens. |
